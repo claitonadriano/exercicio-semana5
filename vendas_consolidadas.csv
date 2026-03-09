@@ -1,0 +1,5 @@
+id_venda,data,id_produto,quantidade,valor_unitario,id_loja,valor_total,mes_ano,nome_produto,categoria,cidade,estado
+1,2024-01-05,P001,2,150.0,L01,300.0,2024-01,Camiseta Básica,Vestuário,São Paulo,SP
+2,2024-01-07,P002,1,89.9,L02,89.9,2024-01,Tênis Esportivo,Calçados,Campinas,SP
+3,2024-01-05,P001,1,150.0,L01,150.0,2024-01,Camiseta Básica,Vestuário,São Paulo,SP
+6,2024-01-10,P002,1,89.9,L02,89.9,2024-01,Tênis Esportivo,Calçados,Campinas,SP
